@@ -1,0 +1,20 @@
+# large intermediate results (figures/ and results/summary.md are committed)
+results/*.pkl
+
+# GHCN-M v4 data (large, downloaded separately, see README)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

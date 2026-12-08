@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stationgame"
+version = "0.1.0"
+description = "Weather-station placement as a convex-concave game on Gaussian-process posterior variance"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Anđela Prodanović" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.8",
+    "matplotlib>=3.5",
+    "gpthesis @ git+https://github.com/andjelaprodanovic/gp-temperature-interpolation.git",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["stationgame"]
